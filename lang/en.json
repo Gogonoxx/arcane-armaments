@@ -1,0 +1,49 @@
+{
+  "AA.title": "Arcane Armaments",
+
+  "AA.element.acid": "Acid",
+  "AA.element.cold": "Cold",
+  "AA.element.electricity": "Electricity",
+  "AA.element.fire": "Fire",
+  "AA.element.sonic": "Sonic",
+  "AA.element.vitality": "Vitality",
+  "AA.element.void": "Void",
+  "AA.element.force": "Force",
+  "AA.element.mental": "Mental",
+  "AA.element.poison": "Poison",
+  "AA.element.none": "None",
+
+  "AA.grade.none": "None",
+  "AA.grade.enchanted": "Enchanted",
+  "AA.grade.greater": "Greater Enchanted",
+  "AA.grade.major": "Major Enchanted",
+
+  "AA.potency.none": "None",
+  "AA.potency.plus1": "+1",
+  "AA.potency.plus2": "+2",
+  "AA.potency.plus3": "+3",
+
+  "AA.label.element": "Element",
+  "AA.label.potency": "Potency",
+  "AA.label.enchantedGrade": "Enchanted Grade",
+  "AA.label.spellAttackBonus": "+{value} item bonus to Spell Attack Rolls",
+  "AA.label.spellDCBonus": "+{value} item bonus to Spell DC",
+  "AA.label.attackPreview": "Attack: {dice} {type} ({effect})",
+
+  "AA.action.name": "Elemental Attack \u2014 {element}",
+  "AA.action.range": "Range 60 feet",
+
+  "AA.effect.acid": "Creates a 10-foot burst of permanent difficult terrain (acid puddle).",
+  "AA.effect.cold": "On hit, target must succeed on a @Check[type:fortitude|against:spell-dc] or take a {value}-foot penalty to movement speed until the end of their next turn.",
+  "AA.effect.electricity": "<strong>Sustain</strong> (1 action): Deal the full damage again. Range 60 feet. Standard PF2E sustain rules (max 1 minute). Effect ends if target moves beyond 60 feet.",
+  "AA.effect.fire": "Two projectiles, each with a separate spell attack roll and damage roll. Can target two different creatures or the same creature. No MAP increase between projectiles.",
+  "AA.effect.sonic": "On hit, target must succeed on a @Check[type:fortitude|against:spell-dc] or become @UUID[Compendium.pf2e.conditionitems.Deafened]{Deafened}.",
+  "AA.effect.vitality": "<strong>Life Siphon</strong>: You gain temporary Hit Points equal to the damage dealt.",
+  "AA.effect.void": "This attack ignores AC bonuses from cover and raised shields.",
+  "AA.effect.force": "On hit, target must succeed on a @Check[type:fortitude|against:spell-dc] or be pushed {value} feet.",
+  "AA.effect.mental": "This attack targets all creatures in a 15-foot cone. Each target must succeed on a @Check[type:will|against:spell-dc] or become @UUID[Compendium.pf2e.conditionitems.Frightened]{Frightened 1}.",
+  "AA.effect.poison": "On hit, target must succeed on a @Check[type:fortitude|against:spell-dc] or take {value} persistent poison damage.",
+
+  "AA.modifier.spellAttack": "Arcane Armaments Potency",
+  "AA.modifier.spellDC": "Arcane Armaments Potency"
+}

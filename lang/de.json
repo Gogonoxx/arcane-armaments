@@ -1,0 +1,49 @@
+{
+  "AA.title": "Arcane Armaments",
+
+  "AA.element.acid": "S\u00e4ure",
+  "AA.element.cold": "K\u00e4lte",
+  "AA.element.electricity": "Elektrizit\u00e4t",
+  "AA.element.fire": "Feuer",
+  "AA.element.sonic": "Schall",
+  "AA.element.vitality": "Vitalit\u00e4t",
+  "AA.element.void": "Leere",
+  "AA.element.force": "Kraft",
+  "AA.element.mental": "Mental",
+  "AA.element.poison": "Gift",
+  "AA.element.none": "Keine",
+
+  "AA.grade.none": "Keine",
+  "AA.grade.enchanted": "Verzaubert",
+  "AA.grade.greater": "St\u00e4rker Verzaubert",
+  "AA.grade.major": "Meisterhaft Verzaubert",
+
+  "AA.potency.none": "Keine",
+  "AA.potency.plus1": "+1",
+  "AA.potency.plus2": "+2",
+  "AA.potency.plus3": "+3",
+
+  "AA.label.element": "Element",
+  "AA.label.potency": "Potenz",
+  "AA.label.enchantedGrade": "Verzauberungsgrad",
+  "AA.label.spellAttackBonus": "+{value} Gegenstandsbonus auf Zauberangriffe",
+  "AA.label.spellDCBonus": "+{value} Gegenstandsbonus auf Zauber-SG",
+  "AA.label.attackPreview": "Angriff: {dice} {type} ({effect})",
+
+  "AA.action.name": "Elementarangriff \u2014 {element}",
+  "AA.action.range": "Reichweite 18 Meter",
+
+  "AA.effect.acid": "Erzeugt ein 3-Meter-Areal aus permanentem schwierigen Gel\u00e4nde (S\u00e4urepf\u00fctze).",
+  "AA.effect.cold": "Bei Treffer muss das Ziel einen @Check[type:fortitude|against:spell-dc] bestehen oder erleidet {value} Fu\u00df Geschwindigkeitsabzug bis zum Ende seines n\u00e4chsten Zuges.",
+  "AA.effect.electricity": "<strong>Aufrechterhalten</strong> (1 Aktion): Vollen Schaden erneut zuf\u00fcgen. Reichweite 18 Meter. Standard PF2E Aufrechterhaltungsregeln (max 1 Minute). Effekt endet wenn Ziel sich weiter als 18 Meter entfernt.",
+  "AA.effect.fire": "Zwei Projektile, jeweils mit eigenem Zauberangriffswurf und Schadenswurf. K\u00f6nnen auf zwei verschiedene Kreaturen oder dieselbe Kreatur gerichtet werden. Keine MAP-Erh\u00f6hung zwischen den Projektilen.",
+  "AA.effect.sonic": "Bei Treffer muss das Ziel einen @Check[type:fortitude|against:spell-dc] bestehen oder wird @UUID[Compendium.pf2e.conditionitems.Deafened]{Taub}.",
+  "AA.effect.vitality": "<strong>Lebensraub</strong>: Du erh\u00e4ltst tempor\u00e4re Trefferpunkte in H\u00f6he des zugef\u00fcgten Schadens.",
+  "AA.effect.void": "Dieser Angriff ignoriert R\u00fcstungsklasse-Boni durch Deckung und erhobene Schilde.",
+  "AA.effect.force": "Bei Treffer muss das Ziel einen @Check[type:fortitude|against:spell-dc] bestehen oder wird {value} Fu\u00df zur\u00fcckgesto\u00dfen.",
+  "AA.effect.mental": "Dieser Angriff trifft alle Kreaturen in einem 4,5-Meter-Kegel. Jedes Ziel muss einen @Check[type:will|against:spell-dc] bestehen oder wird @UUID[Compendium.pf2e.conditionitems.Frightened]{Verängstigt 1}.",
+  "AA.effect.poison": "Bei Treffer muss das Ziel einen @Check[type:fortitude|against:spell-dc] bestehen oder erleidet {value} andauernden Giftschaden.",
+
+  "AA.modifier.spellAttack": "Arcane Armaments Potenz",
+  "AA.modifier.spellDC": "Arcane Armaments Potenz"
+}

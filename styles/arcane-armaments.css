@@ -1,0 +1,72 @@
+/* ─── Arcane Armaments — Sheet Injection Styles ─────────────────────────────── */
+
+.aa-section {
+  border: 1px solid var(--color-border-light-tertiary, #c9c7b8);
+  border-radius: 4px;
+  padding: 8px 10px;
+  margin: 8px 0;
+  background: linear-gradient(135deg, rgba(100, 60, 180, 0.04), rgba(60, 100, 200, 0.04));
+}
+
+.aa-section .aa-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 0.85em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-dark-secondary, #4b4a44);
+  margin-bottom: 6px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--color-border-light-tertiary, #c9c7b8);
+}
+
+.aa-section .aa-header .aa-icon {
+  font-size: 1.1em;
+}
+
+.aa-fields {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 8px;
+  align-items: center;
+}
+
+.aa-fields label {
+  font-size: 0.8em;
+  font-weight: 500;
+  color: var(--color-text-dark-secondary, #4b4a44);
+  white-space: nowrap;
+}
+
+.aa-fields select {
+  font-size: 0.8em;
+  padding: 2px 4px;
+  border: 1px solid var(--color-border-light-tertiary, #c9c7b8);
+  border-radius: 3px;
+  background: var(--color-bg-option, #fff);
+  min-width: 140px;
+}
+
+.aa-preview {
+  margin-top: 6px;
+  padding: 4px 8px;
+  font-size: 0.78em;
+  color: var(--color-text-dark-secondary, #4b4a44);
+  background: rgba(0, 0, 0, 0.03);
+  border-radius: 3px;
+  font-style: italic;
+}
+
+/* Grimoire variant — single row */
+.aa-section.aa-grimoire .aa-fields {
+  grid-template-columns: auto 1fr auto;
+}
+
+.aa-section.aa-grimoire .aa-bonus-text {
+  font-size: 0.78em;
+  color: var(--color-text-dark-secondary, #4b4a44);
+  font-style: italic;
+  padding-left: 4px;
+}
